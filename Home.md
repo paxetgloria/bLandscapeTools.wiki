@@ -1,1 +1,1 @@
-Welcome to the bLandscapeTools wiki!
+Welcome!
