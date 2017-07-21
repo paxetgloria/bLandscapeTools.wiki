@@ -1,2 +1,2 @@
 Welcome!
-![](http://imgur.com/a/wHqEi)
+![SplashScreen](http://imgur.com/a/wHqEi)
