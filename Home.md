@@ -5,5 +5,5 @@ Welcome!
 
 **Supported Formats**
 
-*Imagery(terrain texture) - any supported by [GDAL](http://www.gdal.org/formats_list.html)
-*Elevation(terrain heightmap) - currently only [ARC/INFO ASCII GRID](https://en.wikipedia.org/wiki/Esri_grid)(*.asc)
+* Imagery(terrain texture) - any supported by [GDAL](http://www.gdal.org/formats_list.html)
+* Elevation(terrain heightmap) - currently only [ARC/INFO ASCII GRID](https://en.wikipedia.org/wiki/Esri_grid)(*.asc)
