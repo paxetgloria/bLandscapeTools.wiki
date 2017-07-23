@@ -28,6 +28,7 @@ This texture will be mapped on terrain mesh.
 When user clicks the **Accept** button in file browser, bLT will create a preview image which will be used in the 2D map while importing a location. If texture's resolution is:
 - < 5000x5000px - texture is just copied and renamed to **ProjectData\Texture\previewSatTex.png**
 - > 5000x5000px - texture is resized to 5000x5000px at first and then copied and renamed to **ProjectData\Texture\previewSatTex.png**
+
 [Supported formats](http://www.gdal.org/formats_list.html)
 Height and width of a texture **must be** the same(eg. 12000x12000 px). Currently there's no check in code for that.
 #### Terrain Heightmap
