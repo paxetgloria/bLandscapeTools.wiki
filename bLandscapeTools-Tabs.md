@@ -1,4 +1,4 @@
-### Project Settings
+## Project Settings
 #### Project Folder
 Let you set up a folder where your project will saved. Project file is simply a Blender file(*.blend), named by project folder. If your folder is called for example TestMap then the project file is called **Project_TestMap.blend**
 #### Engine
@@ -17,7 +17,19 @@ For example:
     - Output\
     - ProjectData\
       - Textures\
-- Projec_TestMap.blend
+- Project_TestMap.blend
+
+
+## Data Source
+In this tab user sets up sources necessary for the following work.
+#### Terrain Texture
+
+
+## Locations Manager
+
+## Location/Object(s) Appearance
+
+## Create
 
 
 
