@@ -10,7 +10,7 @@ Let you select a final engine your landscape will be exported to. Currently supp
 Every engine has its own way of handling(rendering) its terrain components, therefore bLT has to know in advance what kind of terrain structure it will has to create.
 #### Create Button
 Once **Project folder** is defined bLT enables the button.
-Pressing this button bLT creates a project file as well as the **Output** and **ProjectData**
+Pressing this button bLT creates a project file as well as the **Output** and **ProjectData** folders in **Project folder**
 
 For example:
 - TestMap\
@@ -21,13 +21,15 @@ For example:
 
 
 ## Data Source
-In this tab user sets up sources necessary for the following work.
+In this tab user sets up sources necessary for the following work. Both terrain's texture and terrain's heightmap can be stored anywhere on your HD.
 #### Terrain Texture
 [Supported formats](http://www.gdal.org/formats_list.html)
 
-Height and width of a texture has to be the same(eg. 12000x12000) as currently there's no check in code for that. 
+Height and width of a texture **must be** the same(eg. 12000x12000). Currently there's no check in code for that.
+When you click the **Accept** button in the file browser
 #### Terrain Heightmap
 Currently supported is only the [ARC/INFO ASCII GRID](https://en.wikipedia.org/wiki/Esri_grid)(*.asc)
+
 
 ## Locations Manager
 
