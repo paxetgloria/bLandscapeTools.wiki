@@ -6,7 +6,6 @@ Let you select a final engine your landscape will be exported to. Currently supp
 * RV engine
 
     * Bohemia Interactive's Arma series, DayZ, TakeOnHelicopters
-
     * Bohemia Interactive Simulation's VBS 1, VBS 2, VBS 3
 
 
