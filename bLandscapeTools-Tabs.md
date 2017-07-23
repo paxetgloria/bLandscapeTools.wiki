@@ -36,9 +36,11 @@ Height and width of a texture **must be** the same(eg. 12000x12000 px). Currentl
 
 
 #### Terrain Heightmap
-Heightmap is used to add an elevation to a grid based mesh.
+Heightmap is used to add an elevation to a grid based mesh. It is mandatory to have a heightmap set to import a location!
 
 When user clicks the **Accept** button in file browser, bLT creates a preview image in the form of a shaded relief which will be used in the 2D map while selecting a location. Preview image is stored in **ProjectData\Texture\previewTerTex.tif** in the resolution of the original heightmap.
+
+Once heightmap is defined, **'+' icon** in the **Locations Manager** tab gets enabled, what allows user to import a location.
 
 Currently supported is the [ARC/INFO ASCII GRID](https://en.wikipedia.org/wiki/Esri_grid)(*.asc) only.
 
