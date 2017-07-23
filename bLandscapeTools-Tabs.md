@@ -27,7 +27,7 @@ In this tab user sets up sources necessary for the following work.
 
 Height and width of a texture has to be the same(eg. 12000x12000) as currently there's no check in code for that. 
 #### Terrain Heightmap
-Currently supported is only 
+Currently supported is only the [ARC/INFO ASCII GRID](https://en.wikipedia.org/wiki/Esri_grid)(*.asc)
 
 ## Locations Manager
 
