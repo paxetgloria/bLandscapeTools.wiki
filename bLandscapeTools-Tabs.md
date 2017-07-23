@@ -26,7 +26,7 @@ In this tab user sets up sources necessary for the following work. Both terrain'
 [Supported formats](http://www.gdal.org/formats_list.html)
 
 Height and width of a texture **must be** the same(eg. 12000x12000). Currently there's no check in code for that.
-When you click the **Accept** button in the file browser
+When user clicks the **Accept** button in the file browser bLT
 #### Terrain Heightmap
 Currently supported is only the [ARC/INFO ASCII GRID](https://en.wikipedia.org/wiki/Esri_grid)(*.asc)
 
