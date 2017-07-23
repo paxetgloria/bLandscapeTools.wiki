@@ -10,7 +10,14 @@ Let you select a final engine your landscape will be exported to. Currently supp
 Every engine has its own way of handling(rendering) its terrain components, therefore bLT has to know in advance what kind of terrain structure it will has to create.
 #### Create Button
 Once **Project folder** is defined bLT enables the button.
-Pressing this button bLT creates a project file as well as the **Output **and **ProjectData**
+Pressing this button bLT creates a project file as well as the **Output ** and **ProjectData**
+
+For example:
+- TestMap\
+    - Output\
+    - ProjectData\
+      - Textures\
+- Projec_TestMap.blend
 
 
 
