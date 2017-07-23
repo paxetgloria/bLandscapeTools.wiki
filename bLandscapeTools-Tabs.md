@@ -39,6 +39,7 @@ Heightmap is used to add an elevation to a grid based mesh.
 When user clicks the **Accept** button in file browser, bLT creates a preview image in the form a shaded relief which will be used in the 2D map while selecting a location. Preview image is stored in **ProjectData\Texture\previewTerTex.tif** in the resolution of the original heightmap.
 
 Currently supported is the [ARC/INFO ASCII GRID](https://en.wikipedia.org/wiki/Esri_grid)(*.asc) only.
+
 RV engine(Arma series, DayZ) supports only 256x256, 512x512, 1024x1024, 2048x2048, 4096x4096 resolution of a heigthmap.
 RV engine(VBS series) supports arbitrary resolutions, but it still **must be** a square(eg. 3000x3000)
 
