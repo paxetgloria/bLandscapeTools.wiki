@@ -4,7 +4,6 @@ Let you set up a folder where your project will saved. Project file is simply a 
 #### Engine
 Let you select a final engine your landscape will be exported to. Currently supported ones are:
 * RV engine
-
     * Bohemia Interactive's Arma series, DayZ, TakeOnHelicopters
     * Bohemia Interactive Simulation's VBS 1, VBS 2, VBS 3
 
