@@ -23,10 +23,13 @@ For example:
 ## Data Source
 In this tab user sets up sources necessary for the following work. Both terrain's texture and terrain's heightmap can be stored anywhere on your HD.
 #### Terrain Texture
-[Supported formats](http://www.gdal.org/formats_list.html)
+This texture will be mapped on terrain mesh.
 
-Height and width of a texture **must be** the same(eg. 12000x12000). Currently there's no check in code for that.
-When user clicks the **Accept** button in the file browser bLT
+When user clicks the **Accept** button in file browser, bLT checks texture's resolution and if it is:
+- < 5000x5000px - texture is just copied over to **ProjectData\Texture\** folder
+- > 5000x5000px - 
+[Supported formats](http://www.gdal.org/formats_list.html)
+Height and width of a texture **must be** the same(eg. 12000x12000 px). Currently there's no check in code for that.
 #### Terrain Heightmap
 Currently supported is only the [ARC/INFO ASCII GRID](https://en.wikipedia.org/wiki/Esri_grid)(*.asc)
 
