@@ -21,7 +21,7 @@ For example:
 
 
 ## Data Source
-In this tab user sets up sources necessary for the following work. Both terrain's texture and terrain's heightmap can be stored anywhere on your HD.
+In this tab user sets up sources necessary for the following work. Both terrain texture and terrain heightmap can be stored anywhere on your HD.
 #### Terrain Texture
 This texture will be mapped on terrain mesh. If terrain texture is not being provided user is still allowed to import a location without a texture.
 
