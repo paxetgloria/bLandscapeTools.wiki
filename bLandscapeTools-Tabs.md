@@ -51,6 +51,10 @@ RV engine(VBS series) supports arbitrary resolutions, but it still **must be** a
 ## Locations Manager
 Locations Manager allows a user to import, commit or remove a location. This tab is enabled once a project has been created.
 
+### What's a location
+
+In the following release there's going to be a visualization(while selecting a location) to see what location(s) are 'occupied' so user won't import a part of location already imported and thus prevents work overwriting.
+
 ## Location/Object(s) Appearance
 
 ## Create
