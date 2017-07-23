@@ -24,7 +24,10 @@ For example:
 In this tab user sets up sources necessary for the following work.
 #### Terrain Texture
 [Supported formats](http://www.gdal.org/formats_list.html)
+
 Height and width of a texture has to be the same(eg. 12000x12000) as currently there's no check in code for that. 
+#### Terrain Heightmap
+Currently supported is only 
 
 ## Locations Manager
 
