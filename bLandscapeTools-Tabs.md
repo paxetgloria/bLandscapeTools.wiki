@@ -51,9 +51,15 @@ RV engine(VBS series) supports arbitrary resolutions, but it still **must be** a
 ## Locations Manager
 Locations Manager allows a user to import, commit or remove a location. This tab is enabled once a project has been created.
 
-### What's a location
+#### What's a location?
+Location is a fraction of original landscape(or game world) in which a user is about to make a change. 
 
-In the following release there's going to be a visualization(while selecting a location) to see what location(s) are 'occupied' so user won't import a part of location already imported and thus prevents work overwriting.
+#### Why locations?
+Blender doesn't provide a terrain(landscape) component that users are familiar with in Unity or UE4. These are well performing structures able to change LODs based on distance as well as working well while sculpting the terrain. This doesn't apply to Blender.
+
+Therefore the idea of locations made into bLT. It allows to import only the part of a landscape that user needs to work on. With this approach user can enjoy good performance while editing terrain or placing up objects into a location. User may have **more than one** location imported, but they **can't overlap!**. In the following release there's going to be a visualization(while selecting a location) to see what location(s) are 'occupied' so user won't import a part of location already imported and thus prevents work overwriting.
+
+Note that user is allowed to import the whole landscape, but this may cause performance issues(or crashes) while importing and working with location. Performance depends on heightmap resolution and user's hardware setup, everyone will find 'its' limits quite easily.
 
 ## Location/Object(s) Appearance
 
