@@ -57,7 +57,8 @@ Location is a fraction of original landscape(or game world) in which a user is a
 #### Why locations?
 Blender doesn't provide a terrain(landscape) component that users are familiar with in Unity or UE4. These are well performing structures able to change LODs based on distance as well as working well while sculpting the terrain. This doesn't apply to Blender.
 
-Therefore the idea of locations made into bLT. It allows to import only the part of a landscape that user needs to work on. With this approach user can enjoy good performance while editing terrain or placing up objects into a location. User may have **more than one** location imported, but they **can't overlap!** In the following release there's going to be a visualization(while selecting a location) to see what location(s) are 'occupied' so user won't import a part of location already imported and thus prevents work overwriting.
+Therefore the idea of locations made into bLT. It allows to import only the part of a landscape that user needs to work on. With this approach user can enjoy good performance while editing terrain or placing up objects into a location. User may have **more than one** location imported, but they **can't overlap!** 
+_In the following release there's going to be a visualization(while selecting a location) to see what location(s) are 'occupied' so user won't import a part of location already imported and thus prevents work overwriting._
 
 Note that user is allowed to import the whole landscape, but this may cause performance issues(or crashes) while importing and working with location. Performance depends on heightmap resolution and user's hardware setup, everyone will find 'its' limits quite easily.
 
