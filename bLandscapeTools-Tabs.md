@@ -60,7 +60,7 @@ Blender doesn't provide a terrain(landscape) component that users are familiar w
 Therefore the idea of locations made into bLT. It allows to import only the part of a landscape that user needs to work on. With this approach user can enjoy good performance while editing terrain or placing up objects into a location. User may have **more than one** location imported, but they **can't overlap!** 
 _In the following release there's going to be a visualization(while selecting a location) to see what location(s) are 'occupied' so user won't import a part of location already imported and thus prevents work overwriting._
 
-Note that user is allowed to import the whole landscape, but this may cause performance issues(or crashes) while importing and working with location. Performance depends on heightmap resolution and user's hardware setup, everyone will find 'its' limits quite easily.
+Note that user is allowed to import the whole landscape, but this may cause performance issues(or crashes) while importing and working with location. Performance depends on heightmap resolution and user's hardware setup, everyone will find 'its' limits quite easily. A test when 2048x2048 heightmap and 15360x15360px terrain texture was imported as a one big location(without objects of course) passed on i7-6700@3.40GHz, 16GB RAM, NVIDIA GTX 970. The location got imported in ~55 seconds and performance in the 3D viewport was feasible.
 
 ## Location/Object(s) Appearance
 
