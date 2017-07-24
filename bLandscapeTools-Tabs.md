@@ -65,6 +65,8 @@ _In the following release there's going to be a visualization(while selecting a 
 
 Note that user is allowed to import the whole landscape, but this may cause performance issues(or crashes) while importing and working with location. Performance depends on heightmap resolution and user's hardware setup, everyone will find 'its' limits quite easily. A test when 2048x2048 heightmap and 15360x15360px terrain texture was imported as a one big location(without objects of course) passed on i7-6700@3.40GHz, 16GB RAM, NVIDIA GTX 970. The location got imported in ~50 seconds and performance in the 3D viewport was feasible.
 
+## Terrain Editing
+
 ## Location/Object(s) Appearance
 
 ## bLTilities
