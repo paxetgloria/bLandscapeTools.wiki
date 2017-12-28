@@ -23,7 +23,7 @@ When user clicks the **Accept** button in file browser, bLT creates a preview im
 
 Once heightmap is defined, **'+' icon** in the Locations Manager tab gets enabled and allows user to import a location.
 
-Currently supported is the [https://en.wikipedia.org/wiki/Esri_grid](ARC/INFO ASCII GRID)(*.asc) only.
+Currently supported is the [ARC/INFO ASCII GRID](https://en.wikipedia.org/wiki/Esri_grid)(*.asc) only.
 
 RV engine(Arma series, DayZ) supports only 256x256, 512x512, 1024x1024, 2048x2048, 4096x4096 resolution of a heigthmap.
 
