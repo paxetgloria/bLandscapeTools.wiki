@@ -3,7 +3,7 @@
 In this tab user sets up sources necessary for the following work. Both terrain texture and terrain heightmap can be stored anywhere on your HD.
 
 This tab is enabled once a project has been created or disabled if there's at least one location imported, in other words, user is not allowed to change source data while there may be still some uncommitted changes.
-
+-----------------------------
 ### Terrain Texture
 
 This texture will be mapped on terrain mesh. If terrain texture is not being provided user is still allowed to import a location without a texture.
