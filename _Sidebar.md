@@ -2,4 +2,4 @@
 
 bLandscapeTools Tabs
 
-- [bLandscapeTools Tabs](bLandscapeTools-Tabs)  
+- [Project Settings](Project-Settings)  
