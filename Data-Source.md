@@ -11,7 +11,6 @@ This texture will be mapped on terrain mesh. If terrain texture is not being pro
 When user clicks the **Accept** button in file browser, bLT creates a preview image which will be used in the 2D map while selecting a location. If texture's resolution is:
 
 * < 5000x5000px - texture is just copied and renamed to **ProjectData\Texture\previewSatTex.png**
-
 * > 5000x5000px - texture is resized to 5000x5000px at first and then copied and renamed to **ProjectData\Texture\previewSatTex.png**. Because of resizing, texture has to be loaded into memory and this process may take a longer time, depending on the resolution of original texture and user's HW setup
 
 Height and width of a texture **must be** the same(eg. 12000x12000 px). Currently there's no check in code for that.
@@ -20,12 +19,12 @@ Height and width of a texture **must be** the same(eg. 12000x12000 px). Currentl
 
 Heightmap is used to add an elevation to a grid based mesh. It is mandatory to have a heightmap set to import a location!
 
-When user clicks the **Accept** button in file browser, bLT creates a preview image in the form of a shaded relief which will be used in the 2D map while selecting a location. Preview image is stored in ProjectData\Texture\previewTerTex.tif in the resolution of the original heightmap.
+When user clicks the **Accept** button in file browser, bLT creates a preview image in the form of a shaded relief which will be used in the 2D map while selecting a location. Preview image is stored in **ProjectData\Texture\previewTerTex.tif** in the resolution of the original heightmap.
 
-Once heightmap is defined, '+' icon in the Locations Manager tab gets enabled, what allows user to import a location.
+Once heightmap is defined, **'+' icon** in the Locations Manager tab gets enabled and allows user to import a location.
 
-Currently supported is the ARC/INFO ASCII GRID(*.asc) only.
+Currently supported is the [https://en.wikipedia.org/wiki/Esri_grid](ARC/INFO ASCII GRID)(*.asc) only.
 
 RV engine(Arma series, DayZ) supports only 256x256, 512x512, 1024x1024, 2048x2048, 4096x4096 resolution of a heigthmap.
 
-RV engine(VBS series) supports arbitrary resolutions, but it still must be a square(eg. 3000x3000)
+RV engine(VBS series) supports arbitrary resolutions, but it still **must be** a square(eg. 3000x3000)
