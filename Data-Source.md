@@ -14,7 +14,7 @@ When user clicks the **Accept** button in file browser, bLT creates a preview im
 * > 5000x5000px - texture is resized to 5000x5000px at first and then copied and renamed to **ProjectData\Texture\previewSatTex.png**. Because of resizing, texture has to be loaded into memory and this process may take a longer time, depending on the resolution of original texture and user's HW setup
 
 Height and width of a texture **must be** the same(eg. 12000x12000 px). Currently there's no check in code for that.
-
+_____
 ### Terrain Heightmap
 
 Heightmap is used to add an elevation to a grid based mesh. It is mandatory to have a heightmap set to import a location!
