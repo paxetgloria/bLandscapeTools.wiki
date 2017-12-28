@@ -28,3 +28,7 @@ Currently supported is the [ARC/INFO ASCII GRID](https://en.wikipedia.org/wiki/E
 RV engine(Arma series, DayZ) supports only 256x256, 512x512, 1024x1024, 2048x2048, 4096x4096 resolution of a heigthmap.
 
 RV engine(VBS series) supports arbitrary resolutions, but it still **must be** a square(eg. 3000x3000)
+
+### Terrain Surface Mask
+### Surfaces Definition
+### Dev. Drive
