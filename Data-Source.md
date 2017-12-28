@@ -1,4 +1,4 @@
-_Note that this tab is present only when a project was created succesfully!_
+**_Note that this tab is present only when a project was created succesfully!_**
 
 In this tab user sets up sources necessary for the following work. Both terrain texture and terrain heightmap can be stored anywhere on your HD.
 
@@ -8,19 +8,18 @@ This tab is enabled once a project has been created or disabled if there's at le
 
 This texture will be mapped on terrain mesh. If terrain texture is not being provided user is still allowed to import a location without a texture.
 
-When user clicks the Accept button in file browser, bLT creates a preview image which will be used in the 2D map while selecting a location. If texture's resolution is:
+When user clicks the **Accept** button in file browser, bLT creates a preview image which will be used in the 2D map while selecting a location. If texture's resolution is:
 
-    < 5000x5000px - texture is just copied and renamed to ProjectData\Texture\previewSatTex.png
-    > 5000x5000px - texture is resized to 5000x5000px at first and then copied and renamed to ProjectData\Texture\previewSatTex.png. Because of resizing, texture has to be loaded into memory and this process may take a longer time, depending on the resolution of original texture and user's HW setup
+* < 5000x5000px - texture is just copied and renamed to **ProjectData\Texture\previewSatTex.png**
+* > 5000x5000px - texture is resized to 5000x5000px at first and then copied and renamed to **ProjectData\Texture\previewSatTex.png**. Because of resizing, texture has to be loaded into memory and this process may take a longer time, depending on the resolution of original texture and user's HW setup
 
-Supported formats
+Height and width of a texture **must be** the same(eg. 12000x12000 px). Currently there's no check in code for that.
 
-Height and width of a texture must be the same(eg. 12000x12000 px). Currently there's no check in code for that.
-Terrain Heightmap
+### Terrain Heightmap
 
 Heightmap is used to add an elevation to a grid based mesh. It is mandatory to have a heightmap set to import a location!
 
-When user clicks the Accept button in file browser, bLT creates a preview image in the form of a shaded relief which will be used in the 2D map while selecting a location. Preview image is stored in ProjectData\Texture\previewTerTex.tif in the resolution of the original heightmap.
+When user clicks the **Accept** button in file browser, bLT creates a preview image in the form of a shaded relief which will be used in the 2D map while selecting a location. Preview image is stored in ProjectData\Texture\previewTerTex.tif in the resolution of the original heightmap.
 
 Once heightmap is defined, '+' icon in the Locations Manager tab gets enabled, what allows user to import a location.
 
