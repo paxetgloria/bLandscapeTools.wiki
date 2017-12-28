@@ -5,9 +5,9 @@ Engine
 
 Let you select a final engine your landscape will be exported to. Currently supported one is:
 
-    RV engine
-        Bohemia Interactive's Arma series, DayZ, TakeOnHelicopters
-        Bohemia Interactive Simulation's VBS 1, VBS 2, VBS 3
+    * RV engine
+*         Bohemia Interactive's Arma series, DayZ, TakeOnHelicopters
+*         Bohemia Interactive Simulation's VBS 1, VBS 2, VBS 3
 
 Every engine has its own way of handling(rendering) its terrain components, therefore bLT has to know in advance what kind of terrain structure it will has to create.
 Create Button
