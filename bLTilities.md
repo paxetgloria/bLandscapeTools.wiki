@@ -27,3 +27,6 @@ This raster provides information on:
 It also provides a histogram of colors(defined in layers.cfg), it reveals surfaces which have very low occurrence and can be removed from tile.
 
 **invalidRGBMask.png**
+
+This black/white mask raster helps to localize pixels with color not defined in layers.cfg(relates to Right number from surfacemask_check.png).
+Note: This file is generated in case there's at least one invalid pixel.
