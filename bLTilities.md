@@ -24,7 +24,7 @@ This raster provides information on:
 * how many colors(Left number) from layers.cfg file is present on the current tile, if count <=6, number has a Green color, otherwise Red
 * how many pixels(Right number) have invalid color(not defined in layers.cfg), if count >0, number has a Red color, otherwise Green
 
-It also provides a histogram of colors(defined in layers.cfg), it reveals surfaces which have very low occurrence and can be removed from tile.
+It also provides a histogram of colors(defined in layers.cfg), it reveals surfaces which have very low occurrence and can be removed or replaced by other more important surfaces.
 
 **invalidRGBMask.png**
 
