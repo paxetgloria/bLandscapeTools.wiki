@@ -17,6 +17,8 @@ Checks for errors in surface mask and generates two additional raster which are 
 * Terrain grid resolution(in pixels) - count of terrain vertices in a row(column)
 * Tile size(in pixels) - width of a single terrain tile's texture
 
+It's recommended to have Blender's System Console turn on(Window -> Toggle System Console) to see the progress as the processing may take some time depending on maps size and your HW.
+
 ### Output rasters
 **surfacemask_check.png**
 
