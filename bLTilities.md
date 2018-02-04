@@ -17,4 +17,5 @@ Checks errors in a surface mask. User has to provide surface mask and layer.cfg 
 * Terrain grid resolution(in pixels) - count of terrain vertices in a row(column)
 * Tile size(in pixels) - width of a single terrain tile's texture
 
-
+### **surfacemask_check.png**
+### **invalidRGBMask.png**
