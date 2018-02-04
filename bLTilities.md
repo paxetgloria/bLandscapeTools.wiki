@@ -12,15 +12,16 @@ Generates an empty(RGB) surface mask in PNG format based on the following parame
 * Default color - a color to fill the image
 
 ## **Check surface mask**
-Checks errors in a surface mask and generates two additional raster which are meant to be used as a overlay(eg. in Photoshop) for original surface mask. User has to provide paths to surface mask file and layer.cfg file and set the following parameters:
+Checks for errors in surface mask and generates two additional raster which are meant to be used as a overlay(eg. in Photoshop) for original surface mask. User has to provide paths to surface mask file and layer.cfg file and set the following parameters:
 * Cell size(in meters) - distance between two neighboring terrain vertices
 * Terrain grid resolution(in pixels) - count of terrain vertices in a row(column)
 * Tile size(in pixels) - width of a single terrain tile's texture
 
-### **surfacemask_check.png**
+### Output rasters
+**surfacemask_check.png**
 This raster provides information on:
 * how many colors(Left number) from layers.cfg file is present on the current tile, if count <=6, number has a Green color, otherwise Red
 * how many pixels(Right number) have invalid color(not defined in layers.cfg), if count >0, number has a Red color, otherwise Green
 
 It also provides a histogram of colors(defined in layers.cfg), it reveals surfaces which have very low occurrence and can be removed from tile.
-### **invalidRGBMask.png**
+**invalidRGBMask.png**
