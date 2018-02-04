@@ -5,6 +5,7 @@ Generates a [ESRI ASCII](http://resources.esri.com/help/9.3/arcgisdesktop/com/gp
 * Cell size - distance between two neighboring terrain vertices
 * Grid resolution - width&height of the final raster
 * Default elevation - default height of terrain
+
 Resulting elevation file is written to **Output path** defined in the addon's preferences
 ### **Generate empty surface mask**
 
