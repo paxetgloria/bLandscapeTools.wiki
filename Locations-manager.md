@@ -11,7 +11,7 @@ _______________________________________
 User is allowed(button enabled) to import a location if, a valid **Terrain Heightmap** has been defined, at least. After pressing **Import button** 3D viewport window automatically changes to a 2D map which allows user to pick up a required location. 2D 
 
 Content of 2D map may vary based on source data provided. In case more than one data source is provided user can cycle through available 2D maps by pressing **Backspace key**.
-https://github.com/paxetgloria/bLTDocumentation/blob/master/2DmapSelection.png
+![](https://github.com/paxetgloria/bLTDocumentation/blob/master/2DmapSelection.png)
 _______________________________________
 ### Commit
 _______________________________________
