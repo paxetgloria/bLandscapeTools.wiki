@@ -8,5 +8,8 @@ An _open eye icon_(not selected location) tells what location is currently the a
 Once user has more than one location imported it's possible to switch among them by clicking on _closed eye icon_.
 
 # Import
+User is allowed(button enabled) to import a location if, a valid **Terrain Heightmap** has been defined, at least. After pressing **Import button** 3D viewport window automatically changes to a 2D map which allows user to pick up a required location. 2D 
+
+Content of 2D map may vary based on source data provided. A shaded 
 # Commit
 # Remove
