@@ -19,7 +19,7 @@ Once **Project folder** is defined bLT enables the button. Pressing this button 
 For example:
 
     TestMap\
-        Output\
-        ProjectData\
-            Textures\
-        Project_TestMap.blend
+    * Output\
+    * ProjectData\
+    * * Textures\
+    * Project_TestMap.blend
