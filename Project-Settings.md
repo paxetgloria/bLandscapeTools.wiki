@@ -1,6 +1,6 @@
 **Project Folder**
 
-Let you set up a folder where your project will saved. Project file is simply a Blender file(*.blend), named by project folder. If your folder is called for example TestMap then the project file is called **Project_TestMap.blend**
+Let you set up a folder where your project will saved. Project file is simply a Blender file(*.blend), named by project folder. If your folder is called for example TestMap then the project file is called **Project_TestMap.blend**. It's recommended to have a folder you're about to save your project into, empty.
 
 **Engine**
 
