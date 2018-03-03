@@ -22,4 +22,4 @@ For example:
         Output\
         ProjectData\
             Textures\
-    Project_TestMap.blend
+        Project_TestMap.blend
