@@ -12,7 +12,7 @@ Generates an empty(RGB) surface mask in PNG format based on the following parame
 * Default color - a color to fill the image
 
 ## **Check surface mask**
-Checks for errors in surface mask and generates two additional raster which are meant to be used as a overlay(eg. in Photoshop) for original surface mask. User has to provide paths to surface mask file and layer.cfg file and set the following parameters:
+Checks for errors in surface mask and generates two additional raster which are meant to be used as an overlay(eg. in Photoshop) for original surface mask. User has to provide paths to surface mask file and layer.cfg file and set the following parameters:
 * Cell size(in meters) - distance between two neighboring terrain vertices
 * Terrain grid resolution(in pixels) - count of terrain vertices in a row(column)
 * Tile size(in pixels) - width of a single terrain tile's texture
